@@ -1,0 +1,52 @@
+ID Venda,Data,Cliente,Cidade,Produto,Quantidade,Valor Unitário,Status
+1,15/03/2025,João,São Luís,Notebook,2,"3500,00",Pago
+2,16/03/2025,,Imperatriz,notebook,três,"3500,00",Pago
+3,data_errada,Ana,Timon,Mouse,1,"80,00",Pendente
+4,18/03/2025,Carlos,São Luís,Teclado,2,"120,00",Pago
+5,19/03/2025,Marina,Bacabal,Monitor,1,"900,00",Pago
+6,20/03/2025,Pedro,Imperatriz,mouse,2,"80,00",Cancelado
+7,21/03/2025,Lucas,Timon,Notebook,1,"3500,00",Pago
+8,22/03/2025,Fernanda,São Luís,Headset,2,"250,00",Pago
+9,23/03/2025,Rafael,Balsas,Monitor,1,"900,00",Pendente
+10,24/03/2025,Juliana,Pinheiro,Teclado,dois,"120,00",Pago
+11,25/03/2025,,São Luís,Mouse,3,"80,00",Pago
+12,26/03/2025,Patrícia,Imperatriz,Notebook,1,"3500,00",Pago
+13,27/03/2025,Gabriel,Timon,Monitor,1,"900,00",Pago
+14,28/03/2025,Amanda,São Luís,HeadSet,1,"250,00",Pendente
+15,29/03/2025,Bruno,Bacabal,Teclado,2,"120,00",Pago
+16,30/03/2025,Camila,Imperatriz,Mouse,1,"80,00",Pago
+17,31/03/2025,Diego,Balsas,Notebook,1,"3500,00",Cancelado
+18,01/04/2025,Eduarda,São Luís,Monitor,1,"900,00",Pago
+19,02/04/2025,Felipe,Timon,Teclado,3,"120,00",Pago
+20,03/04/2025,Gustavo,Pinheiro,Mouse,2,"80,00",Pendente
+21,04/04/2025,Helena,São Luís,Notebook,1,"3500,00",Pago
+22,05/04/2025,Igor,Bacabal,Monitor,1,"900,00",Pago
+23,06/04/2025,Joana,Imperatriz,Headset,2,"250,00",Pago
+24,07/04/2025,Kaio,Timon,Mouse,1,"80,00",Pago
+25,08/04/2025,Larissa,São Luís,Teclado,2,"120,00",Pendente
+26,09/04/2025,Marcelo,Balsas,Notebook,1,"3500,00",Pago
+27,10/04/2025,Natália,Imperatriz,Monitor,1,"900,00",Pago
+28,11/04/2025,Otávio,Pinheiro,Headset,1,"250,00",Pago
+29,12/04/2025,Paula,São Luís,Mouse,2,"80,00",Pago
+30,13/04/2025,Ricardo,Timon,Notebook,1,"3500,00",Pago
+31,14/04/2025,Sabrina,Bacabal,Teclado,1,"120,00",Pago
+32,15/04/2025,Thiago,Imperatriz,Monitor,1,"900,00",Cancelado
+33,16/04/2025,Ursula,São Luís,Headset,2,"250,00",Pago
+34,17/04/2025,Vinicius,Balsas,Mouse,3,"80,00",Pago
+35,18/04/2025,Wesley,Timon,Notebook,1,"3500,00",Pago
+36,19/04/2025,Yasmin,Pinheiro,Teclado,2,"120,00",Pago
+37,20/04/2025,Zeca,São Luís,Monitor,1,"900,00",Pendente
+38,21/04/2025,Aline,Imperatriz,Headset,1,"250,00",Pago
+39,22/04/2025,Breno,Bacabal,Mouse,2,"80,00",Pago
+40,23/04/2025,Carla,Timon,Notebook,1,"3500,00",Pago
+41,24/04/2025,Daniel,São Luís,Teclado,2,"120,00",Pago
+42,25/04/2025,Elisa,Balsas,Monitor,1,"900,00",Pago
+43,26/04/2025,Fábio,Imperatriz,Mouse,1,"80,00",Pago
+44,27/04/2025,Gisele,Pinheiro,Headset,2,"250,00",Pendente
+45,28/04/2025,Henrique,São Luís,Notebook,1,"3500,00",Pago
+46,29/04/2025,Isabela,Timon,Monitor,1,"900,00",Pago
+47,30/04/2025,João,São Luís,Notebook,2,"3500,00",Pago
+47,30/04/2025,João,São Luís,Notebook,2,"3500,00",Pago
+48,31/04/2025,Karen,Bacabal,Mouse,,,"Pago"
+49,01/05/2025,Leonardo,Imperatriz,Teclado,2,"120,00",Pago
+50,02/05/2025,Marcos,Timon,Headset,1,"250,00",Pago
